@@ -1,0 +1,19 @@
+# python-legal-object-ttl
+
+> Python example for expiring signed legal-tech objects after a matter follow-up window.
+
+## What this repository proves
+
+User outcome: A focused Python workflow that decides when a signed legal delivery expires and applies that decision to object storage.
+Use case: legal-object-retention
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `storage.object.list`
+
+Infrai capabilities used: storage.bucket.create, storage.object.put, storage.object.list, storage.object.delete
+Runnable entry points: see README.md
+Verification sources: `tests/test_legal_object_ttl.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
